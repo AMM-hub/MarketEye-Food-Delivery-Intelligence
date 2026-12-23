@@ -1,0 +1,702 @@
+[
+  {
+    "id": "OL-001",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #1)"
+  },
+  {
+    "id": "OL-002",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #2)"
+  },
+  {
+    "id": "OL-003",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #3)"
+  },
+  {
+    "id": "OL-004",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #4)"
+  },
+  {
+    "id": "OL-005",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #5)"
+  },
+  {
+    "id": "OL-006",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #6)"
+  },
+  {
+    "id": "OL-007",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #7)"
+  },
+  {
+    "id": "OL-008",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #8)"
+  },
+  {
+    "id": "OL-009",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #9)"
+  },
+  {
+    "id": "OL-010",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #10)"
+  },
+  {
+    "id": "OL-011",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #11)"
+  },
+  {
+    "id": "OL-012",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #12)"
+  },
+  {
+    "id": "OL-013",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #13)"
+  },
+  {
+    "id": "OL-014",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #14)"
+  },
+  {
+    "id": "OL-015",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #15)"
+  },
+  {
+    "id": "OL-016",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #16)"
+  },
+  {
+    "id": "OL-017",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #17)"
+  },
+  {
+    "id": "OL-018",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #18)"
+  },
+  {
+    "id": "OL-019",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #19)"
+  },
+  {
+    "id": "OL-020",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #20)"
+  },
+  {
+    "id": "OL-021",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #21)"
+  },
+  {
+    "id": "OL-022",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #22)"
+  },
+  {
+    "id": "OL-023",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #23)"
+  },
+  {
+    "id": "OL-024",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #24)"
+  },
+  {
+    "id": "OL-025",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #25)"
+  },
+  {
+    "id": "OL-026",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #26)"
+  },
+  {
+    "id": "OL-027",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #27)"
+  },
+  {
+    "id": "OL-028",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #28)"
+  },
+  {
+    "id": "OL-029",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #29)"
+  },
+  {
+    "id": "OL-030",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #30)"
+  },
+  {
+    "id": "OL-031",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #31)"
+  },
+  {
+    "id": "OL-032",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #32)"
+  },
+  {
+    "id": "OL-033",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #33)"
+  },
+  {
+    "id": "OL-034",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #34)"
+  },
+  {
+    "id": "OL-035",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #35)"
+  },
+  {
+    "id": "OL-036",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #36)"
+  },
+  {
+    "id": "OL-037",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #37)"
+  },
+  {
+    "id": "OL-038",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #38)"
+  },
+  {
+    "id": "OL-039",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #39)"
+  },
+  {
+    "id": "OL-040",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #40)"
+  },
+  {
+    "id": "OL-041",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #41)"
+  },
+  {
+    "id": "OL-042",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #42)"
+  },
+  {
+    "id": "OL-043",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #43)"
+  },
+  {
+    "id": "OL-044",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #44)"
+  },
+  {
+    "id": "OL-045",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #45)"
+  },
+  {
+    "id": "OL-046",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #46)"
+  },
+  {
+    "id": "OL-047",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #47)"
+  },
+  {
+    "id": "OL-048",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #48)"
+  },
+  {
+    "id": "OL-049",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #49)"
+  },
+  {
+    "id": "OL-050",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #50)"
+  },
+  {
+    "id": "OL-051",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #51)"
+  },
+  {
+    "id": "OL-052",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #52)"
+  },
+  {
+    "id": "OL-053",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #53)"
+  },
+  {
+    "id": "OL-054",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #54)"
+  },
+  {
+    "id": "OL-055",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #55)"
+  },
+  {
+    "id": "OL-056",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #56)"
+  },
+  {
+    "id": "OL-057",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #57)"
+  },
+  {
+    "id": "OL-058",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #58)"
+  },
+  {
+    "id": "OL-059",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #59)"
+  },
+  {
+    "id": "OL-060",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #60)"
+  },
+  {
+    "id": "OL-061",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #61)"
+  },
+  {
+    "id": "OL-062",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #62)"
+  },
+  {
+    "id": "OL-063",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #63)"
+  },
+  {
+    "id": "OL-064",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #64)"
+  },
+  {
+    "id": "OL-065",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #65)"
+  },
+  {
+    "id": "OL-066",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #66)"
+  },
+  {
+    "id": "OL-067",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #67)"
+  },
+  {
+    "id": "OL-068",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #68)"
+  },
+  {
+    "id": "OL-069",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #69)"
+  },
+  {
+    "id": "OL-070",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #70)"
+  },
+  {
+    "id": "OL-071",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #71)"
+  },
+  {
+    "id": "OL-072",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #72)"
+  },
+  {
+    "id": "OL-073",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #73)"
+  },
+  {
+    "id": "OL-074",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #74)"
+  },
+  {
+    "id": "OL-075",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #75)"
+  },
+  {
+    "id": "OL-076",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #76)"
+  },
+  {
+    "id": "OL-077",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #77)"
+  },
+  {
+    "id": "OL-078",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #78)"
+  },
+  {
+    "id": "OL-079",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #79)"
+  },
+  {
+    "id": "OL-080",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #80)"
+  },
+  {
+    "id": "OL-081",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #81)"
+  },
+  {
+    "id": "OL-082",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #82)"
+  },
+  {
+    "id": "OL-083",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #83)"
+  },
+  {
+    "id": "OL-084",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #84)"
+  },
+  {
+    "id": "OL-085",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #85)"
+  },
+  {
+    "id": "OL-086",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #86)"
+  },
+  {
+    "id": "OL-087",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #87)"
+  },
+  {
+    "id": "OL-088",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #88)"
+  },
+  {
+    "id": "OL-089",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #89)"
+  },
+  {
+    "id": "OL-090",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #90)"
+  },
+  {
+    "id": "OL-091",
+    "verification_status": "Verified",
+    "evidence_reliability": "A",
+    "expected_valid": true,
+    "note": "Official Commercial Registry (CR) filing record (case #91)"
+  },
+  {
+    "id": "OL-092",
+    "verification_status": "Verified",
+    "evidence_reliability": "B",
+    "expected_valid": false,
+    "note": "Trade press article cannot establish Verified (case #92)"
+  },
+  {
+    "id": "OL-093",
+    "verification_status": "Verified",
+    "evidence_reliability": "C",
+    "expected_valid": false,
+    "note": "Interview or panel claim cannot establish Verified (case #93)"
+  },
+  {
+    "id": "OL-094",
+    "verification_status": "Verified",
+    "evidence_reliability": "D",
+    "expected_valid": false,
+    "note": "Social media rumor blocked from Verified (case #94)"
+  },
+  {
+    "id": "OL-095",
+    "verification_status": "Verified",
+    "evidence_reliability": "E",
+    "expected_valid": false,
+    "note": "Unreliable source blocked from Verified (case #95)"
+  },
+  {
+    "id": "OL-096",
+    "verification_status": "Verified",
+    "evidence_reliability": "F",
+    "expected_valid": false,
+    "note": "Unjudged source blocked from Verified (case #96)"
+  },
+  {
+    "id": "OL-097",
+    "verification_status": "Strongly Supported",
+    "evidence_reliability": "B",
+    "expected_valid": true,
+    "note": "Demo corporate website brand portfolio (case #97)"
+  },
+  {
+    "id": "OL-098",
+    "verification_status": "Probable",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Shared CloudFork dispatch hub signal (case #98)"
+  },
+  {
+    "id": "OL-099",
+    "verification_status": "Unverified",
+    "evidence_reliability": "D",
+    "expected_valid": true,
+    "note": "Preserved honestly as Unverified (case #99)"
+  },
+  {
+    "id": "OL-100",
+    "verification_status": "Disputed",
+    "evidence_reliability": "C",
+    "expected_valid": true,
+    "note": "Conflicting franchise filings flagged Disputed (case #100)"
+  }
+]

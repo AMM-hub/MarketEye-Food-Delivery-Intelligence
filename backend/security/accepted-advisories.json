@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "policy": "Only advisories with NO published fix version may be accepted here, and only with compensating controls plus an expiry date <= 180 days out. Advisories that have a fix are always release-blocking (see backend/scripts/pip_audit_gate.py).",
+  "accepted": [
+    {
+      "id": "GHSA-rr9w-vmjp-9cg9",
+      "aliases": ["CVE-2026-137940"],
+      "package": "pillow",
+      "rationale": "No fixed release exists: the OSV range is introduced=0 / last_affected=13.0.0, and 13.0.0 is the newest Pillow on PyPI (released 2026-10-16). No pin or downgrade can clear it. Tracked until upstream ships a fixed release.",
+      "compensating_controls": "The flaw is reachable only through PIL.ImageMath integer divide/modulo on a mode-'I' image with an INT32_MIN pixel and a -1 operand. The backend never imports ImageMath (asserted by tests/test_dependency_advisory_acceptance.py); Pillow is used solely in app/engines/redaction.py for Image.open -> convert('RGB') -> resize/getdata perceptual hash -> ImageDraw.rectangle masking -> PNG re-encode, i.e. no pixel arithmetic and no modulo/divide operators. Worst case per the advisory is a crash (SIGFPE), not memory corruption.",
+      "reviewed": "2026-12-23",
+      "expires": "2027-06-20"
+    }
+  ]
+}

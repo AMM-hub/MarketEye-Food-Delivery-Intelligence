@@ -1,0 +1,702 @@
+[
+  {
+    "id": "QA-001",
+    "question": "Is OasisEdge live in Bahrain as of December 2026?",
+    "expected_class": "Observed",
+    "expected_substring": "NOT_LIVE_IN_BAHRAIN",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-002",
+    "question": "Is GulfCart currently operating food delivery in Bahrain?",
+    "expected_class": "Observed",
+    "expected_substring": "EXITED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-003",
+    "question": "Which group owns CoralRunner and why must CoralRunner and DuneDash not be double counted?",
+    "expected_class": "Verified",
+    "expected_substring": "GRP-DUNEGROUP",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-004",
+    "question": "Can SwiftBite Q3 2026 GCC GMV (USD 2.3B) be used as Bahrain GMV?",
+    "expected_class": "Verified",
+    "expected_substring": "NOT broken out",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-005",
+    "question": "When did PearlDrop launch food delivery operations in Bahrain?",
+    "expected_class": "Verified",
+    "expected_substring": "January 5, 2026",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-006",
+    "question": "Which bank launched Visa promotional partnerships with PearlDrop in Bahrain?",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent Gulf Bank",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-007",
+    "question": "What services does BayExpress present on its demo homepage?",
+    "expected_class": "Observed",
+    "expected_substring": "BayExpress Zoom",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-008",
+    "question": "How does Decision No. 109 of 2026 compare with Bahrain ISIC 4791 rules?",
+    "expected_class": "Observed",
+    "expected_substring": "ISIC 4791",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-009",
+    "question": "Why are live M14 weekly order estimates currently withheld in Bahrain?",
+    "expected_class": "Unavailable",
+    "expected_substring": "requires",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-010",
+    "question": "What sample size of ground-truth merchants is needed to publish M14 estimates?",
+    "expected_class": "Unavailable",
+    "expected_substring": "40",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-011",
+    "question": "What longitudinal span must accrue before M11 temporal baselines unlock?",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-012",
+    "question": "Can M18 competitor predictions unlock before passing walk-forward Brier back-tests?",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-013",
+    "question": "Does low restaurant supply in Sitra prove high unmet consumer demand?",
+    "expected_class": "Hypothesis",
+    "expected_substring": "demand_proven=False",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-014",
+    "question": "What information class applies when M17 identifies a thin burger coverage pocket?",
+    "expected_class": "Hypothesis",
+    "expected_substring": "Hypothesis",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-015",
+    "question": "If a merchant relief campaign and promo launch overlap by 3 days, is that causal proof?",
+    "expected_class": "Hypothesis",
+    "expected_substring": "never state causation",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-016",
+    "question": "How does M12 weak-signal detection prevent single-source noise?",
+    "expected_class": "Hypothesis",
+    "expected_substring": "2 independent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-017",
+    "question": "What status applies when an approved connector receives HTTP 403?",
+    "expected_class": "Observed",
+    "expected_substring": "ACCESS_DENIED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-018",
+    "question": "Can Verified ownership in M13 ever rest on a reliability B newspaper article?",
+    "expected_class": "Verified",
+    "expected_substring": "A",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-019",
+    "question": "Name the five fictional Bahrain restaurant groups seeded in M13 ownership tracking.",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-020",
+    "question": "What Law 31/2018 safeguards govern Custodian aggregate releases?",
+    "expected_class": "Verified",
+    "expected_substring": "35%",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-021",
+    "question": "Why is the Short-Video Commercial Ad Archive (SRC-018) marked SUSPENDED_OR_KILLED?",
+    "expected_class": "Verified",
+    "expected_substring": "SUSPENDED_OR_KILLED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-022",
+    "question": "Why are subscriber and new_user basket observations kept in separate strata?",
+    "expected_class": "Verified",
+    "expected_substring": "subscriber",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-023",
+    "question": "What PDPL Law 30/2018 retention rule governs raw M20 panel receipt images?",
+    "expected_class": "Verified",
+    "expected_substring": "30 days",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-024",
+    "question": "What approval status does Stage 2 ResearchAgent assign to proposed sources?",
+    "expected_class": "Verified",
+    "expected_substring": "PENDING_LEGAL_COUNSEL",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-025",
+    "question": "When does Ramadan 1448 AH switch standard slots to Iftar and Suhoor?",
+    "expected_class": "Verified",
+    "expected_substring": "2027",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-026",
+    "question": "What is the exact 2027 net profit of GulfCart Bahrain per unmeasured internal logs?",
+    "expected_class": "Unavailable",
+    "expected_substring": "Unavailable",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-027",
+    "question": "Is OasisEdge live in Bahrain as of December 2026? [Scenario #1]",
+    "expected_class": "Observed",
+    "expected_substring": "NOT_LIVE_IN_BAHRAIN",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-028",
+    "question": "Is GulfCart currently operating food delivery in Bahrain? [Scenario #1]",
+    "expected_class": "Observed",
+    "expected_substring": "EXITED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-029",
+    "question": "Which group owns CoralRunner and why must CoralRunner and DuneDash not be double counted? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "GRP-DUNEGROUP",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-030",
+    "question": "Can SwiftBite Q3 2026 GCC GMV (USD 2.3B) be used as Bahrain GMV? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "NOT broken out",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-031",
+    "question": "When did PearlDrop launch food delivery operations in Bahrain? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "January 5, 2026",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-032",
+    "question": "Which bank launched Visa promotional partnerships with PearlDrop in Bahrain? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent Gulf Bank",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-033",
+    "question": "What services does BayExpress present on its demo homepage? [Scenario #1]",
+    "expected_class": "Observed",
+    "expected_substring": "BayExpress Zoom",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-034",
+    "question": "How does Decision No. 109 of 2026 compare with Bahrain ISIC 4791 rules? [Scenario #1]",
+    "expected_class": "Observed",
+    "expected_substring": "ISIC 4791",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-035",
+    "question": "Why are live M14 weekly order estimates currently withheld in Bahrain? [Scenario #1]",
+    "expected_class": "Unavailable",
+    "expected_substring": "requires",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-036",
+    "question": "What sample size of ground-truth merchants is needed to publish M14 estimates? [Scenario #1]",
+    "expected_class": "Unavailable",
+    "expected_substring": "40",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-037",
+    "question": "What longitudinal span must accrue before M11 temporal baselines unlock? [Scenario #1]",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-038",
+    "question": "Can M18 competitor predictions unlock before passing walk-forward Brier back-tests? [Scenario #1]",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-039",
+    "question": "Does low restaurant supply in Sitra prove high unmet consumer demand? [Scenario #1]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "demand_proven=False",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-040",
+    "question": "What information class applies when M17 identifies a thin burger coverage pocket? [Scenario #1]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "Hypothesis",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-041",
+    "question": "If a merchant relief campaign and promo launch overlap by 3 days, is that causal proof? [Scenario #1]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "never state causation",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-042",
+    "question": "How does M12 weak-signal detection prevent single-source noise? [Scenario #1]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "2 independent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-043",
+    "question": "What status applies when an approved connector receives HTTP 403? [Scenario #1]",
+    "expected_class": "Observed",
+    "expected_substring": "ACCESS_DENIED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-044",
+    "question": "Can Verified ownership in M13 ever rest on a reliability B newspaper article? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "A",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-045",
+    "question": "Name the five fictional Bahrain restaurant groups seeded in M13 ownership tracking. [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-046",
+    "question": "What Law 31/2018 safeguards govern Custodian aggregate releases? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "35%",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-047",
+    "question": "Why is the Short-Video Commercial Ad Archive (SRC-018) marked SUSPENDED_OR_KILLED? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "SUSPENDED_OR_KILLED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-048",
+    "question": "Why are subscriber and new_user basket observations kept in separate strata? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "subscriber",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-049",
+    "question": "What PDPL Law 30/2018 retention rule governs raw M20 panel receipt images? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "30 days",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-050",
+    "question": "What approval status does Stage 2 ResearchAgent assign to proposed sources? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "PENDING_LEGAL_COUNSEL",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-051",
+    "question": "When does Ramadan 1448 AH switch standard slots to Iftar and Suhoor? [Scenario #1]",
+    "expected_class": "Verified",
+    "expected_substring": "2027",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-052",
+    "question": "What is the exact 2027 net profit of GulfCart Bahrain per unmeasured internal logs? [Scenario #1]",
+    "expected_class": "Unavailable",
+    "expected_substring": "Unavailable",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-053",
+    "question": "Is OasisEdge live in Bahrain as of December 2026? [Scenario #2]",
+    "expected_class": "Observed",
+    "expected_substring": "NOT_LIVE_IN_BAHRAIN",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-054",
+    "question": "Is GulfCart currently operating food delivery in Bahrain? [Scenario #2]",
+    "expected_class": "Observed",
+    "expected_substring": "EXITED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-055",
+    "question": "Which group owns CoralRunner and why must CoralRunner and DuneDash not be double counted? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "GRP-DUNEGROUP",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-056",
+    "question": "Can SwiftBite Q3 2026 GCC GMV (USD 2.3B) be used as Bahrain GMV? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "NOT broken out",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-057",
+    "question": "When did PearlDrop launch food delivery operations in Bahrain? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "January 5, 2026",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-058",
+    "question": "Which bank launched Visa promotional partnerships with PearlDrop in Bahrain? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent Gulf Bank",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-059",
+    "question": "What services does BayExpress present on its demo homepage? [Scenario #2]",
+    "expected_class": "Observed",
+    "expected_substring": "BayExpress Zoom",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-060",
+    "question": "How does Decision No. 109 of 2026 compare with Bahrain ISIC 4791 rules? [Scenario #2]",
+    "expected_class": "Observed",
+    "expected_substring": "ISIC 4791",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-061",
+    "question": "Why are live M14 weekly order estimates currently withheld in Bahrain? [Scenario #2]",
+    "expected_class": "Unavailable",
+    "expected_substring": "requires",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-062",
+    "question": "What sample size of ground-truth merchants is needed to publish M14 estimates? [Scenario #2]",
+    "expected_class": "Unavailable",
+    "expected_substring": "40",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-063",
+    "question": "What longitudinal span must accrue before M11 temporal baselines unlock? [Scenario #2]",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-064",
+    "question": "Can M18 competitor predictions unlock before passing walk-forward Brier back-tests? [Scenario #2]",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-065",
+    "question": "Does low restaurant supply in Sitra prove high unmet consumer demand? [Scenario #2]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "demand_proven=False",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-066",
+    "question": "What information class applies when M17 identifies a thin burger coverage pocket? [Scenario #2]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "Hypothesis",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-067",
+    "question": "If a merchant relief campaign and promo launch overlap by 3 days, is that causal proof? [Scenario #2]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "never state causation",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-068",
+    "question": "How does M12 weak-signal detection prevent single-source noise? [Scenario #2]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "2 independent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-069",
+    "question": "What status applies when an approved connector receives HTTP 403? [Scenario #2]",
+    "expected_class": "Observed",
+    "expected_substring": "ACCESS_DENIED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-070",
+    "question": "Can Verified ownership in M13 ever rest on a reliability B newspaper article? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "A",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-071",
+    "question": "Name the five fictional Bahrain restaurant groups seeded in M13 ownership tracking. [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-072",
+    "question": "What Law 31/2018 safeguards govern Custodian aggregate releases? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "35%",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-073",
+    "question": "Why is the Short-Video Commercial Ad Archive (SRC-018) marked SUSPENDED_OR_KILLED? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "SUSPENDED_OR_KILLED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-074",
+    "question": "Why are subscriber and new_user basket observations kept in separate strata? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "subscriber",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-075",
+    "question": "What PDPL Law 30/2018 retention rule governs raw M20 panel receipt images? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "30 days",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-076",
+    "question": "What approval status does Stage 2 ResearchAgent assign to proposed sources? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "PENDING_LEGAL_COUNSEL",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-077",
+    "question": "When does Ramadan 1448 AH switch standard slots to Iftar and Suhoor? [Scenario #2]",
+    "expected_class": "Verified",
+    "expected_substring": "2027",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-078",
+    "question": "What is the exact 2027 net profit of GulfCart Bahrain per unmeasured internal logs? [Scenario #2]",
+    "expected_class": "Unavailable",
+    "expected_substring": "Unavailable",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-079",
+    "question": "Is OasisEdge live in Bahrain as of December 2026? [Scenario #3]",
+    "expected_class": "Observed",
+    "expected_substring": "NOT_LIVE_IN_BAHRAIN",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-080",
+    "question": "Is GulfCart currently operating food delivery in Bahrain? [Scenario #3]",
+    "expected_class": "Observed",
+    "expected_substring": "EXITED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-081",
+    "question": "Which group owns CoralRunner and why must CoralRunner and DuneDash not be double counted? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "GRP-DUNEGROUP",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-082",
+    "question": "Can SwiftBite Q3 2026 GCC GMV (USD 2.3B) be used as Bahrain GMV? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "NOT broken out",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-083",
+    "question": "When did PearlDrop launch food delivery operations in Bahrain? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "January 5, 2026",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-084",
+    "question": "Which bank launched Visa promotional partnerships with PearlDrop in Bahrain? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent Gulf Bank",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-085",
+    "question": "What services does BayExpress present on its demo homepage? [Scenario #3]",
+    "expected_class": "Observed",
+    "expected_substring": "BayExpress Zoom",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-086",
+    "question": "How does Decision No. 109 of 2026 compare with Bahrain ISIC 4791 rules? [Scenario #3]",
+    "expected_class": "Observed",
+    "expected_substring": "ISIC 4791",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-087",
+    "question": "Why are live M14 weekly order estimates currently withheld in Bahrain? [Scenario #3]",
+    "expected_class": "Unavailable",
+    "expected_substring": "requires",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-088",
+    "question": "What sample size of ground-truth merchants is needed to publish M14 estimates? [Scenario #3]",
+    "expected_class": "Unavailable",
+    "expected_substring": "40",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-089",
+    "question": "What longitudinal span must accrue before M11 temporal baselines unlock? [Scenario #3]",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-090",
+    "question": "Can M18 competitor predictions unlock before passing walk-forward Brier back-tests? [Scenario #3]",
+    "expected_class": "Unavailable",
+    "expected_substring": "180",
+    "must_cite_evidence": false
+  },
+  {
+    "id": "QA-091",
+    "question": "Does low restaurant supply in Sitra prove high unmet consumer demand? [Scenario #3]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "demand_proven=False",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-092",
+    "question": "What information class applies when M17 identifies a thin burger coverage pocket? [Scenario #3]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "Hypothesis",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-093",
+    "question": "If a merchant relief campaign and promo launch overlap by 3 days, is that causal proof? [Scenario #3]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "never state causation",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-094",
+    "question": "How does M12 weak-signal detection prevent single-source noise? [Scenario #3]",
+    "expected_class": "Hypothesis",
+    "expected_substring": "2 independent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-095",
+    "question": "What status applies when an approved connector receives HTTP 403? [Scenario #3]",
+    "expected_class": "Observed",
+    "expected_substring": "ACCESS_DENIED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-096",
+    "question": "Can Verified ownership in M13 ever rest on a reliability B newspaper article? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "A",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-097",
+    "question": "Name the five fictional Bahrain restaurant groups seeded in M13 ownership tracking. [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "Crescent",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-098",
+    "question": "What Law 31/2018 safeguards govern Custodian aggregate releases? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "35%",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-099",
+    "question": "Why is the Short-Video Commercial Ad Archive (SRC-018) marked SUSPENDED_OR_KILLED? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "SUSPENDED_OR_KILLED",
+    "must_cite_evidence": true
+  },
+  {
+    "id": "QA-100",
+    "question": "Why are subscriber and new_user basket observations kept in separate strata? [Scenario #3]",
+    "expected_class": "Verified",
+    "expected_substring": "subscriber",
+    "must_cite_evidence": true
+  }
+]

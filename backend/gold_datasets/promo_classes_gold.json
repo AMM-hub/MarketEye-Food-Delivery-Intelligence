@@ -1,0 +1,2002 @@
+[
+  {
+    "text": "Free delivery on all burger orders today in Bahrain!",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع طلبات القهوة اليوم بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 30% off your favorite smashed burgers — Code: BURGER30",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 25% على جميع المشروبات الباردة لفترة محدودة",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD using code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم بقيمة 2 دينار بحريني كود SAVE2",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Iced Spanish Lattes this weekend",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على وجبات البرجر",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card exclusive 40% discount on PearlDrop",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم خاص لحاملي بطاقات فيزا بنك الهلال على طلبات بيرل دروب",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn 5% BayExpress Credit Cashback on every BayExpress Zoom delivery order",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "احصل على كاش باك رصيد باي اكسبرس مع كل طلب توصيل",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day: exclusive subscriber deals and zero delivery fee",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس بمناسبة يوم المشترك",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "PearlDrop announces SME commission reduction window for <=5 branch partners",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم الصغيرة والمتوسطة في البحرين",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Ramadan Iftar Family Box Combo for 4 persons",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي بأسعار مميزة",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 20% discount campaign on coffee chains",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "حملة خصم 15% بتمويل المطعم على وجبات الغداء",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "2 for 1 specialty coffees at RoastHouse Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Mastercard World cardholders save on SwiftBite Bahrain",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Free delivery across Seef on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Seef بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 25% off your order in Seef — Code: SAVE25",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 30% على طلبات Burgers في Seef",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Seef code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Seef",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Burgers meals across Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Burgers في Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Seef",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Seef",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Seef",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Seef",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Seef",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Seef",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Burgers restaurants in Seef",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Seef",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Seef",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Seef",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 25% discount across Seef",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Burgers offer in Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 15% weekend offer on Burgers in Seef",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Juffair on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Juffair بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 30% off your order in Juffair — Code: SAVE30",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 15% على طلبات Burgers في Juffair",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Juffair code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Juffair",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Burgers meals across Juffair",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Burgers في Juffair",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Juffair",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Juffair",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Juffair",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Juffair",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Juffair",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Juffair",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Burgers restaurants in Juffair",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Juffair",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Juffair",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Juffair",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 30% discount across Juffair",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Burgers offer in Juffair",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 20% weekend offer on Burgers in Juffair",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Manama on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Manama بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 15% off your order in Manama — Code: SAVE15",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 20% على طلبات Coffee في Manama",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Manama code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Manama",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Coffee meals across Manama",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Coffee في Manama",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Manama",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Manama",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Manama",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Manama",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Manama",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Manama",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Coffee restaurants in Manama",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Manama",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Manama",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Manama",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 15% discount across Manama",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Coffee offer in Manama",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 25% weekend offer on Coffee in Manama",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Riffa on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Riffa بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 20% off your order in Riffa — Code: SAVE20",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 25% على طلبات Coffee في Riffa",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Riffa code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Riffa",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Coffee meals across Riffa",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Coffee في Riffa",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Riffa",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Riffa",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Riffa",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Riffa",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Riffa",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Riffa",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Coffee restaurants in Riffa",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Riffa",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Riffa",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Riffa",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 20% discount across Riffa",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Coffee offer in Riffa",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 30% weekend offer on Coffee in Riffa",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Adliya on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Adliya بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 25% off your order in Adliya — Code: SAVE25",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 30% على طلبات Pizza في Adliya",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Adliya code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Adliya",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Pizza meals across Adliya",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Pizza في Adliya",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Adliya",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Adliya",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Adliya",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Adliya",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Adliya",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Adliya",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Pizza restaurants in Adliya",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Adliya",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Adliya",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Adliya",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 25% discount across Adliya",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Pizza offer in Adliya",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 15% weekend offer on Pizza in Adliya",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Muharraq on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Muharraq بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 30% off your order in Muharraq — Code: SAVE30",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 15% على طلبات Pizza في Muharraq",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Muharraq code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Muharraq",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Pizza meals across Muharraq",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Pizza في Muharraq",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Muharraq",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Muharraq",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Muharraq",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Muharraq",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Muharraq",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Muharraq",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Pizza restaurants in Muharraq",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Muharraq",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Muharraq",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Muharraq",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 30% discount across Muharraq",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Pizza offer in Muharraq",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 20% weekend offer on Pizza in Muharraq",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Saar on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Saar بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 15% off your order in Saar — Code: SAVE15",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 20% على طلبات Arabic Cuisine في Saar",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Saar code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Saar",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Arabic Cuisine meals across Saar",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Arabic Cuisine في Saar",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Saar",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Saar",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Saar",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Saar",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Saar",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Saar",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Arabic Cuisine restaurants in Saar",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Saar",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Saar",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Saar",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 15% discount across Saar",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Arabic Cuisine offer in Saar",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 25% weekend offer on Arabic Cuisine in Saar",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Isa Town on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Isa Town بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 20% off your order in Isa Town — Code: SAVE20",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 25% على طلبات Arabic Cuisine في Isa Town",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Isa Town code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Isa Town",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Arabic Cuisine meals across Isa Town",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Arabic Cuisine في Isa Town",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Isa Town",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Isa Town",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Isa Town",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Isa Town",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Isa Town",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Isa Town",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Arabic Cuisine restaurants in Isa Town",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Isa Town",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Isa Town",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Isa Town",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 20% discount across Isa Town",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Arabic Cuisine offer in Isa Town",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 30% weekend offer on Arabic Cuisine in Isa Town",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Amwaj on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Amwaj بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 25% off your order in Amwaj — Code: SAVE25",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 30% على طلبات Burgers في Amwaj",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Amwaj code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Amwaj",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Burgers meals across Amwaj",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Burgers في Amwaj",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Amwaj",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Amwaj",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Amwaj",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Amwaj",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Amwaj",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Amwaj",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Burgers restaurants in Amwaj",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Amwaj",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Amwaj",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Amwaj",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 25% discount across Amwaj",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Burgers offer in Amwaj",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 15% weekend offer on Burgers in Amwaj",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Sitra on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Sitra بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 30% off your order in Sitra — Code: SAVE30",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 15% على طلبات Burgers في Sitra",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Sitra code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Sitra",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Burgers meals across Sitra",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Burgers في Sitra",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Sitra",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Sitra",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Sitra",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Sitra",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Sitra",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Sitra",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Burgers restaurants in Sitra",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Sitra",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Sitra",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Sitra",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 30% discount across Sitra",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Burgers offer in Sitra",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 20% weekend offer on Burgers in Sitra",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Seef on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Seef بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 15% off your order in Seef — Code: SAVE15",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 20% على طلبات Coffee في Seef",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Seef code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Seef",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Coffee meals across Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Coffee في Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Seef",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Seef",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Seef",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Seef",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Seef",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Seef",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Coffee restaurants in Seef",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Seef",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Seef",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Seef",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 15% discount across Seef",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Coffee offer in Seef",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 25% weekend offer on Coffee in Seef",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Juffair on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Juffair بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 20% off your order in Juffair — Code: SAVE20",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 25% على طلبات Coffee في Juffair",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Juffair code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Juffair",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Coffee meals across Juffair",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Coffee في Juffair",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Juffair",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Juffair",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Juffair",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Juffair",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Juffair",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Juffair",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Coffee restaurants in Juffair",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Juffair",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Juffair",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Juffair",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 20% discount across Juffair",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Coffee offer in Juffair",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 30% weekend offer on Coffee in Juffair",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Manama on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Manama بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 25% off your order in Manama — Code: SAVE25",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 30% على طلبات Pizza في Manama",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Manama code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Manama",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Pizza meals across Manama",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Pizza في Manama",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Manama",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Manama",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Manama",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Manama",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Manama",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Manama",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Pizza restaurants in Manama",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Manama",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Manama",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Manama",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 25% discount across Manama",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Pizza offer in Manama",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 15% weekend offer on Pizza in Manama",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Riffa on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Riffa بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 30% off your order in Riffa — Code: SAVE30",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 15% على طلبات Pizza في Riffa",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Riffa code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Riffa",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Pizza meals across Riffa",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Pizza في Riffa",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Riffa",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Riffa",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Riffa",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Riffa",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Riffa",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Riffa",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Pizza restaurants in Riffa",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Riffa",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Riffa",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Riffa",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 30% discount across Riffa",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Pizza offer in Riffa",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 20% weekend offer on Pizza in Riffa",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Adliya on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Adliya بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 15% off your order in Adliya — Code: SAVE15",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 20% على طلبات Arabic Cuisine في Adliya",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Adliya code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Adliya",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Arabic Cuisine meals across Adliya",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Arabic Cuisine في Adliya",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Adliya",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Adliya",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Adliya",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Adliya",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Adliya",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Adliya",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Arabic Cuisine restaurants in Adliya",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Adliya",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Adliya",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Adliya",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 15% discount across Adliya",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Arabic Cuisine offer in Adliya",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 25% weekend offer on Arabic Cuisine in Adliya",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Muharraq on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Muharraq بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 20% off your order in Muharraq — Code: SAVE20",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 25% على طلبات Arabic Cuisine في Muharraq",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Muharraq code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Muharraq",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Arabic Cuisine meals across Muharraq",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Arabic Cuisine في Muharraq",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Muharraq",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Muharraq",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Muharraq",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Muharraq",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Muharraq",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Muharraq",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Arabic Cuisine restaurants in Muharraq",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Muharraq",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Muharraq",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Muharraq",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 20% discount across Muharraq",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Arabic Cuisine offer in Muharraq",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 30% weekend offer on Arabic Cuisine in Muharraq",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Saar on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Saar بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 25% off your order in Saar — Code: SAVE25",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 30% على طلبات Burgers في Saar",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Saar code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Saar",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Burgers meals across Saar",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Burgers في Saar",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Saar",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Saar",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Saar",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Saar",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Saar",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Saar",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Burgers restaurants in Saar",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Saar",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Saar",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Saar",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 25% discount across Saar",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Burgers offer in Saar",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 15% weekend offer on Burgers in Saar",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  },
+  {
+    "text": "Free delivery across Isa Town on orders over 3 BHD",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "توصيل مجاني لجميع الطلبات في Isa Town بدون رسوم توصيل",
+    "expected_type": "FREE_DELIVERY",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Enjoy 30% off your order in Isa Town — Code: SAVE30",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "خصم 15% على طلبات Burgers في Isa Town",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Get 1.500 BHD off orders over 5 BHD in Isa Town code BAH15",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كوبون خصم 2 دينار بحريني كود BH2 در Isa Town",
+    "expected_type": "FIXED_DISCOUNT",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Buy 1 Get 1 Free on Burgers meals across Isa Town",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "اشتري واحد واحصل على الثاني مجاناً على Burgers في Isa Town",
+    "expected_type": "BOGO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Crescent Gulf Bank Visa Credit Card discount in Isa Town",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بطاقات بنك الخليج التجاري فيزا عروض خاصة في Isa Town",
+    "expected_type": "BANK_PARTNERSHIP",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Earn BayExpress Credit cashback on orders in Isa Town",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "كاش باك رصيد باي اكسبرس مع طلبات Isa Town",
+    "expected_type": "CASHBACK",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SwiftBite Plus Day subscriber exclusive deals in Isa Town",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "عروض حصرية لمشتركي سويفت بايت بلس في Isa Town",
+    "expected_type": "SUBSCRIPTION_PROMO",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "SME commission cut window for Burgers restaurants in Isa Town",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "برنامج تخفيض العمولة ودعم المطاعم في Isa Town",
+    "expected_type": "MERCHANT_RELIEF",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Iftar family box combo offer for groups in Isa Town",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "بوكس إفطار رمضاني عائلي وجبة عائلية في Isa Town",
+    "expected_type": "BUNDLE_OFFER",
+    "expected_funding": "UNDISCLOSED"
+  },
+  {
+    "text": "Platform-funded 30% discount across Isa Town",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "PLATFORM"
+  },
+  {
+    "text": "Merchant-funded Buy 1 Get 1 Burgers offer in Isa Town",
+    "expected_type": "BOGO",
+    "expected_funding": "MERCHANT"
+  },
+  {
+    "text": "Co-funded 20% weekend offer on Burgers in Isa Town",
+    "expected_type": "PERCENT_DISCOUNT",
+    "expected_funding": "SHARED"
+  }
+]

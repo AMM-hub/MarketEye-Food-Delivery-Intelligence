@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="899" height="353" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="28" y="42" font-size="19" font-weight="700" fill="#0f172a">1,400 author-generated regression cases, all checks passing</text>
+<text x="28" y="64" font-size="12.5" fill="#64748b">regression scores on author-generated data — dashed line = target (not real-world accuracy)</text>
+<text x="28" y="109" font-size="12.5" font-weight="600" fill="#0f172a">Entity resolution</text>
+<text x="28" y="124" font-size="10.5" fill="#64748b">500 labelled pairs</text>
+<text x="752" y="115" font-size="11.5" font-weight="600" fill="#0f172a">precision 1.000 · recall 0.996</text>
+<rect x="300" y="100" width="440" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="300" y="100" width="438" height="20" rx="5" fill="#16a34a"/>
+<line x1="731" y1="96" x2="731" y2="122" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="28" y="153" font-size="12.5" font-weight="600" fill="#0f172a">Product matching</text>
+<text x="28" y="168" font-size="10.5" fill="#64748b">300 labelled pairs</text>
+<text x="752" y="159" font-size="11.5" font-weight="600" fill="#0f172a">precision 1.000</text>
+<rect x="300" y="144" width="440" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="300" y="144" width="440" height="20" rx="5" fill="#16a34a"/>
+<line x1="718" y1="140" x2="718" y2="166" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="28" y="197" font-size="12.5" font-weight="600" fill="#0f172a">Promotion classifier</text>
+<text x="28" y="212" font-size="10.5" fill="#64748b">400 labelled records</text>
+<text x="752" y="203" font-size="11.5" font-weight="600" fill="#0f172a">macro-F1 1.000</text>
+<rect x="300" y="188" width="440" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="300" y="188" width="440" height="20" rx="5" fill="#0891b2"/>
+<line x1="674" y1="184" x2="674" y2="210" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="28" y="244" font-size="12.5" font-weight="600" fill="#0f172a">Ownership links</text>
+<text x="28" y="259" font-size="10.5" fill="#64748b">100 candidate edges</text>
+<rect x="300" y="232" width="118" height="24" rx="12" fill="#dcfce7"/>
+<text x="322" y="249" font-size="12" font-weight="700" fill="#15803d">✓ pass</text>
+<text x="434" y="249" font-size="11.5" font-weight="600" fill="#0f172a">0 false “Verified” edges</text>
+<text x="28" y="284" font-size="12.5" font-weight="600" fill="#0f172a">Citation-grounded Q&amp;A</text>
+<text x="28" y="299" font-size="10.5" fill="#64748b">100 questions</text>
+<rect x="300" y="272" width="118" height="24" rx="12" fill="#dcfce7"/>
+<text x="322" y="289" font-size="12" font-weight="700" fill="#15803d">✓ pass</text>
+<text x="434" y="289" font-size="11.5" font-weight="600" fill="#0f172a">0 unsupported claims</text>
+<text x="28" y="338" font-size="11" fill="#94a3b8">generated from local GET /api/v1/governance/gold-eval (or embedded snapshot) · regression scores on author-generated data, not real-world accuracy</text>
+</svg>

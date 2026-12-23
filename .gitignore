@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+backend/.venv/
+.venv/
+
+# Local databases & runtime state (recreate with alembic + bootstrap)
+*.db
+*.sqlite*
+backups/
+storage/
+backend/storage/
+backend/alembic/versions/__pycache__/
+
+# Node / Nuxt
+node_modules/
+frontend/.nuxt/
+frontend/.output/
+frontend/.nitro/
+frontend/.data/
+frontend/dist/
+frontend/.env
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
