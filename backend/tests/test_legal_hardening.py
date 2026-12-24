@@ -434,3 +434,24 @@ def test_daily_flow_purges_expired_raw_panel_images(db_sessions, tmp_path: Path,
         assert fresh_row.raw_deleted_at is None
     finally:
         get_settings.cache_clear()
+
+
+def test_tier2_sync_endpoint_returns_403_with_gate_refusal_when_nothing_approved(db_sessions):
+    """Default seed has 0 production-authorised sources: the sync endpoint must refuse cleanly, not 500."""
+    mdb, cdb = db_sessions
+    _override_deps(mdb, cdb)
+    try:
+        client = TestClient(app)
+        tok = client.post("/api/v1/auth/login", json={
+            "email": "analyst@marketeye.bh", "password": "MarketEye!Analyst2026",
+        }).json()["access_token"]
+        resp = client.post(
+            "/api/v1/evidence/sync/approved-feeds",
+            headers={"Authorization": f"Bearer {tok}"},
+        )
+        assert resp.status_code == 403
+        detail = resp.json()["detail"]
+        assert "Source Approval Gate" in detail
+        assert "PENDING_LEGAL_COUNSEL" in detail
+    finally:
+        app.dependency_overrides.clear()

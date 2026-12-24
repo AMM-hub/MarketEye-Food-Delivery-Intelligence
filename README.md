@@ -38,7 +38,7 @@ aggregation design for merchant payout data.
 Nuxt 3 (Vue 3 + TypeScript) · Tailwind CSS (RTL) · ECharts · Leaflet (OpenStreetMap) · Docker Compose ·
 Nginx · GitHub Actions CI.
 
-**How to run it.** Requires Python 3.12 and Node 24 LTS.
+**How to run it.** Requires Python 3.12, Node 24 LTS and [uv](https://docs.astral.sh/uv/) (used for the backend virtualenv and install).
 
 ```bash
 # 1) Backend — http://localhost:8000  (Windows Git Bash: source .venv/Scripts/activate)

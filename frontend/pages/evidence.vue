@@ -7,7 +7,7 @@
       </div>
       <div class="flex flex-wrap gap-2">
         <button type="button" :disabled="syncing" class="btn-primary h-9" @click="runApprovedFeeds">
-          {{ syncing ? "..." : (lang === "ar" ? "مزامنة المصادر المعتمدة (Tier 2)" : "Sync Approved Tier-2 Feeds (SRC-012/013/019)") }}
+          {{ syncing ? "..." : (lang === "ar" ? "تشغيل مزامنة المستوى الثاني (خاضعة لبوابة الموافقة)" : "Run Tier-2 Sync (SAR-gated)") }}
         </button>
         <button type="button" :disabled="syncing" class="btn-sky h-9" @click="runSync">
           {{ syncing ? "..." : t.syncOpenData }}
@@ -353,7 +353,7 @@ async function runApprovedFeeds() {
   syncing.value = true;
   try {
     const res = await apiFetch<any>("/evidence/sync/approved-feeds", { method: "POST" });
-    notify(`Executed ${res.executed_count} approved feeds`, "success");
+    notify(`Executed ${res.executed_count} Tier-2 feeds`, "success");
     await loadAll();
   } catch (err: any) {
     notify(err?.data?.detail || "Feed execution failed", "error");
