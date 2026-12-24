@@ -99,8 +99,19 @@ python docs/assets/generate_charts.py
 ### Backend — Python 3.12 · FastAPI · Alembic
 ```bash
 cd backend
-uv venv --python 3.12 .venv && source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
+uv venv --python 3.12 .venv
+source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
+                                   # Windows Git Bash:   source .venv/Scripts/activate
 uv pip install -e ".[dev]"
+
+# Local .env (optional for SQLite dev — built-in defaults work — required before Docker/staging):
+cp ../.env.example .env
+# IMPORTANT: JWT_SECRET must be non-empty once .env exists, or POST /auth/login fails with a 500
+# (empty HMAC key). Generate one and paste it after JWT_SECRET= :
+python -c "import secrets; print(secrets.token_urlsafe(48))"
+# Git Bash shortcut that does it for you:
+# sed -i "s|^JWT_SECRET=.*|JWT_SECRET=$(python -c 'import secrets; print(secrets.token_urlsafe(48))')|" .env
+
 alembic upgrade head
 python -m app.seed.bootstrap
 uvicorn app.main:app --reload --port 8000
@@ -116,6 +127,8 @@ npm ci
 npm run dev            # or: npm run build
 ```
 Open `http://localhost:3000` — 13 routes (`/`, `/baskets`, `/coverage`, `/restaurants/[id]`, `/promotions`, `/strategy`, `/alerts`, `/evidence`, `/graph`, `/map`, `/social`, `/order-estimation`, `/intelligence`), full Arabic RTL, `MODE_A / MODE_B / MODE_C` switching, and phone executive brief.
+
+**Demo login:** click **RBAC Sign In** in the sidebar and sign in as `analyst@marketeye.bh` / `MarketEye!Analyst2026` (the dialog pre-fills the analyst email; the password field is empty by design). If the backend is not on `http://localhost:8000`, set `NUXT_PUBLIC_API_BASE` in `frontend/.env` (for example `NUXT_PUBLIC_API_BASE=http://localhost:18000/api/v1`).
 
 Map tiles default to OpenStreetMap Standard Tile Layer via `NUXT_PUBLIC_MAP_TILE_URL` and `NUXT_PUBLIC_MAP_ATTRIBUTION` — see [`docs/MAP_TILES.md`](./docs/MAP_TILES.md).
 
