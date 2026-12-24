@@ -2,19 +2,21 @@
 """Generate the README SVG charts from the local seeded API with an embedded fallback snapshot.
 
 Usage:  python docs/assets/generate_charts.py
-Reads:  http://127.0.0.1:18000/api/v1/evidence/sources  and  /governance/gold-eval
+Reads:  http://127.0.0.1:8000/api/v1/evidence/sources  and  /governance/gold-eval
+        (override with the MARKET_EYE_API_BASE env var, e.g. http://127.0.0.1:18000/api/v1)
 Writes: docs/assets/gates.svg, docs/assets/gold.svg
 Falls back to embedded snapshot values if the local seeded API is not running.
 """
 from __future__ import annotations
 
 import json
+import os
 import urllib.request
 from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-API = "http://127.0.0.1:18000/api/v1"
+API = os.environ.get("MARKET_EYE_API_BASE", "http://127.0.0.1:8000/api/v1").rstrip("/")
 
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 INK = "#0f172a"
