@@ -2,7 +2,8 @@
 """Build a self-contained HTML brochure for the Through the Eye tour.
 
 Usage:  python docs/assets/build_tour_pdf.py   (writes HTML into a temp dir and prints its path)
-Then:   brave.exe --headless --print-to-pdf=docs/Through-the-Eye.pdf file:///<temp html>
+Then:   brave.exe --headless=new --no-pdf-header-footer --print-to-pdf=docs/Through-the-Eye.pdf \
+                  file:///<temp html>
 """
 import base64
 import tempfile
@@ -37,223 +38,273 @@ CSS = """
 html, body { margin: 0; padding: 0; }
 body {
   font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
-  background: #0b1220; color: #e2e8f0; font-size: 11px; line-height: 1.55;
+  background: #0b1220; color: #e2e8f0; font-size: 10.5px; line-height: 1.5;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
 .page {
-  width: 210mm; height: 297mm; padding: 14mm 14mm 16mm; page-break-after: always;
+  width: 210mm; height: 297mm; padding: 13mm 14mm 15mm; page-break-after: always;
   position: relative; overflow: hidden; background: #0b1220;
 }
 .page:last-child { page-break-after: auto; }
 .page-header {
   display: flex; justify-content: space-between; align-items: center;
-  border-bottom: 1px solid #1e293b; padding-bottom: 6px; margin-bottom: 14px;
+  border-bottom: 1px solid #1e293b; padding-bottom: 6px; margin-bottom: 12px;
   font-family: 'Consolas', 'SFMono-Regular', monospace; font-size: 8.5px; letter-spacing: .08em;
 }
 .brand { color: #38bdf8; font-weight: 700; }
 .kicker { color: #64748b; }
-h1 { font-size: 30px; line-height: 1.15; margin: 0 0 10px; color: #f8fafc; letter-spacing: -0.01em; }
-h2 { font-size: 18px; margin: 0 0 10px; color: #f8fafc; }
-h3 { font-size: 12px; margin: 14px 0 6px; color: #7dd3fc; text-transform: uppercase; letter-spacing: .06em; }
-p { margin: 0 0 8px; color: #cbd5e1; }
-ul { margin: 0 0 8px; padding-left: 16px; }
-li { margin-bottom: 4px; color: #cbd5e1; }
-code { font-family: 'Consolas', monospace; font-size: 9.5px; background: #111c2e; color: #7dd3fc;
+h1 { font-size: 30px; line-height: 1.12; margin: 0 0 10px; color: #f8fafc; letter-spacing: -0.01em; }
+h2 { font-size: 17px; margin: 0 0 9px; color: #f8fafc; }
+h3 { font-size: 11px; margin: 12px 0 5px; color: #7dd3fc; text-transform: uppercase; letter-spacing: .06em; }
+p { margin: 0 0 7px; color: #cbd5e1; }
+ul { margin: 0 0 7px; padding-left: 15px; }
+li { margin-bottom: 3.5px; color: #cbd5e1; }
+code { font-family: 'Consolas', monospace; font-size: 9px; background: #111c2e; color: #7dd3fc;
   padding: 1px 4px; border-radius: 3px; }
-pre { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 10px 12px;
-  font-family: 'Consolas', monospace; font-size: 9px; color: #a5f3fc; white-space: pre-wrap; margin: 0 0 10px; }
+pre { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 9px 11px;
+  font-family: 'Consolas', monospace; font-size: 8.5px; color: #a5f3fc; white-space: pre-wrap; margin: 0 0 9px; line-height: 1.4; }
 .notice { border: 1px solid #0e7490; background: #082f49; color: #a5f3fc; border-radius: 8px;
-  padding: 8px 11px; margin: 0 0 12px; font-size: 10px; }
+  padding: 7px 10px; margin: 0 0 10px; font-size: 9.5px; }
 .notice b { color: #e0f2fe; }
-.tagline { color: #94a3b8; font-size: 12px; margin-bottom: 14px; }
-.shot { width: 93%; border: 1px solid #1e293b; border-radius: 8px; display: block; margin: 4px auto 6px; }
-.caption { color: #64748b; font-size: 9px; margin: -2px 0 10px; text-align: center; }
+.tagline { color: #94a3b8; font-size: 12px; margin-bottom: 12px; }
+.shot { width: 90%; border: 1px solid #1e293b; border-radius: 8px; display: block; margin: 3px auto 6px; }
+.caption { color: #64748b; font-size: 8.5px; margin: -2px 0 8px; text-align: center; }
 .cols { display: flex; gap: 12px; }
 .cols > div { flex: 1; }
-.card { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 9px 11px; margin-bottom: 8px; }
-.card h4 { margin: 0 0 4px; font-size: 11px; color: #e2e8f0; }
-.card p { margin: 0; font-size: 10px; color: #94a3b8; }
+.card { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 8px 10px; margin-bottom: 7px; }
+.card h4 { margin: 0 0 3px; font-size: 10.5px; color: #e2e8f0; }
+.card p { margin: 0; font-size: 9.5px; color: #94a3b8; }
 .cover-mark { font-family: 'Consolas', monospace; font-size: 9px; color: #38bdf8; letter-spacing: .18em; }
 .cover-meta { position: absolute; bottom: 12mm; left: 14mm; right: 14mm; border-top: 1px solid #1e293b;
   padding-top: 8px; font-family: 'Consolas', monospace; font-size: 8.5px; color: #64748b;
   display: flex; justify-content: space-between; }
-.big { font-size: 13px; color: #e2e8f0; }
+.big { font-size: 12.5px; color: #e2e8f0; }
 .mono { font-family: 'Consolas', monospace; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 9px; font-size: 9.5px; }
+th { text-align: left; color: #7dd3fc; font-weight: 600; border-bottom: 1px solid #1e293b; padding: 4px 6px 4px 0; }
+td { border-bottom: 1px solid #131f33; padding: 4px 6px 4px 0; color: #cbd5e1; vertical-align: top; }
+td b { color: #f1f5f9; }
 .footer-note { position: absolute; bottom: 8mm; left: 14mm; right: 14mm; font-size: 8px; color: #475569;
   border-top: 1px solid #1e293b; padding-top: 5px; display: flex; justify-content: space-between; }
 """
+
+EPI_ROWS = [
+    ("Verified", "Confirmed against a primary record (filing, registry entry)."),
+    ("Observed", "Seen directly by a cleared collector at a point in time."),
+    ("Panel-reported", "Submitted by a consented consumer-panel member."),
+    ("Estimated", "Modelled from data; published only with an interval."),
+    ("Hypothesis", "An analyst lead, not yet evidence."),
+    ("Prediction", "Forward-looking call with horizon and probability."),
+    ("Unavailable", "The system declines to answer and says why."),
+]
+
+ADMIRALTY_L = [
+    ("A", "Authoritative"), ("B", "Usually reliable"), ("C", "Fairly reliable"),
+    ("D", "Not usually reliable"), ("E", "Unreliable"), ("F", "Cannot be judged"),
+]
+ADMIRALTY_C = [
+    ("1", "Confirmed by an independent source"), ("2", "Probably true"), ("3", "Possibly true"),
+    ("4", "Doubtful"), ("5", "Improbable"), ("6", "Cannot be judged"),
+]
+
+EPI_TABLE = "<table><tr><th>Badge</th><th>What it means</th></tr>" + "".join(
+    f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in EPI_ROWS
+) + "</table>"
+
+ADM_TABLE = "<div class='cols'><div><table><tr><th>Rel.</th><th>Source</th></tr>" + "".join(
+    f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in ADMIRALTY_L
+) + "</table></div><div><table><tr><th>Cred.</th><th>Information</th></tr>" + "".join(
+    f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in ADMIRALTY_C
+) + "</table></div></div>"
 
 PAGES = []
 
 PAGES.append("""
 <section class="page">
   <div class="page-header"><span class="brand">MARKET EYE</span><span class="kicker">Fictionalized Showcase Edition</span></div>
-  <div style="margin-top:48mm">
+  <div style="margin-top:44mm">
     <div class="cover-mark">THROUGH THE EYE</div>
     <h1 style="font-size:42px; margin-top:8px;">Through the Eye:<br/>a quick tour of MarketEye</h1>
-    <p class="tagline">An evidence-gated, bilingual (EN/AR) competitive-intelligence prototype for
-    Bahrain's food-delivery market — and a five-minute walkthrough of what makes it different.</p>
+    <p class="tagline">A guided walkthrough of a competitive-intelligence dashboard that is built to say
+    "I don't know" — and why that is harder than it sounds.</p>
     <div class="notice">
-      <b>Fictional data — prototype only.</b> Every platform, restaurant group, brand, bank, exchange and
-      regulatory timeline in this demo (<code>SwiftBite</code>, <code>DuneDash</code>, <code>PearlDrop</code>,
-      <code>BayExpress</code>, <code>CoralRunner</code>, <code>OasisEdge</code>, <code>GulfCart</code>) is a
-      <b>100% fictional synthetic fixture</b>. Nothing is scraped; no real company data is published.
-      Portfolio / R&amp;D prototype — not a certified compliance product.
+      <b>Fictional data — prototype only.</b> The platforms, restaurant groups, banks, exchanges and
+      regulatory events shown throughout (<code>SwiftBite</code>, <code>DuneDash</code>, <code>PearlDrop</code>,
+      <code>BayExpress</code>, <code>CoralRunner</code>, <code>OasisEdge</code>, <code>GulfCart</code>) are
+      synthetic fixtures created for this demo. Nothing here is scraped or real. Portfolio / R&amp;D
+      prototype — not a certified compliance product.
     </div>
-    <div class="cols" style="margin-top:14px;">
-      <div class="card"><h4>The problem</h4><p>Market dashboards rarely say where a number comes from —
-      and the food-delivery numbers that matter are the hardest to obtain lawfully.</p></div>
-      <div class="card"><h4>The idea</h4><p>Source-approval gates first, provenance second, and an
-      explicit <span class="mono">Unavailable</span> wherever clearance does not exist.</p></div>
-    </div>
-    <div class="cols">
-      <div class="card"><h4>What you get</h4><p>FastAPI + Nuxt 3 prototype: SAR gate, evidence records,
-      Bahrain map, bilingual RTL UI, custodian-enclave design.</p></div>
-      <div class="card"><h4>How to read this</h4><p>Four screenshot stops, then "how it works" and an
-      honest list of the prototype's edges.</p></div>
+    <div class="cols" style="margin-top:12px;">
+      <div class="card"><h4>What this is</h4><p>Six stops through the running app, a badge-reading guide,
+      the one rule behind the design, a glossary and an honest list of the demo's edges.</p></div>
+      <div class="card"><h4>How to read it</h4><p>Start anywhere. Every screenshot is from the seeded
+      fictional demo with the synthetic-data banner visible.</p></div>
     </div>
   </div>
   <div class="cover-meta"><span>github.com/AMM-hub/MarketEye-Food-Delivery-Intelligence</span><span>docs/THROUGH_THE_EYE.md</span></div>
 </section>
 """)
 
-PAGES.append(page("What is this project?", """
-<p>Ask most dashboards "where does this number come from?" and you get a scraped screen, a guess, or
-silence. For food-delivery intelligence the figures that matter — all-in checkout cost, merchant net
-payout, fee structure — are the hardest to get without crossing legal or technical boundaries.</p>
-<p class="big"><b>MarketEye flips the order of operations: source-approval gates first, provenance
-second, and an explicit <span class="mono">Unavailable</span> wherever clearance does not exist.</b></p>
-<h3>What the prototype demonstrates</h3>
-<ul>
-  <li><b>Source Approval Record (SAR) gate</b> — every connector must pass it before it may run.</li>
-  <li><b>Provenance-linked evidence records</b> — Admiralty reliability × credibility, decay deadlines,
-      hash-chained audit trail.</li>
-  <li><b>Bilingual EN / AR (RTL) dashboard</b> — Bahrain map, evidence drawer, mode switching.</li>
-  <li><b>Refusal states instead of invented numbers</b> — the UI shows why data is unavailable.</li>
-</ul>
-<h3>Run it in 30 seconds</h3>
-<pre># Terminal 1 — backend on http://localhost:8000
-cd backend
-uv venv --python 3.12 .venv &amp;&amp; source .venv/bin/activate   # Windows Git Bash: source .venv/Scripts/activate
-uv pip install -e ".[dev]"
-alembic upgrade head &amp;&amp; python -m app.seed.bootstrap
-uvicorn app.main:app --port 8000
-
-# Terminal 2 — frontend on http://localhost:3000
-cd frontend &amp;&amp; npm ci &amp;&amp; npm run dev</pre>
-<p>Open <b>http://localhost:3000</b>, click <b>RBAC Sign In</b>, and use
-<code>analyst@marketeye.bh</code> / <code>MarketEye!Analyst2026</code>. Needs Python 3.12, Node 24 LTS and uv.</p>
-<div class="notice">If you create a local <code>backend/.env</code> from <code>.env.example</code>, set a non-empty
-<code>JWT_SECRET</code> first — an empty value makes login fail with a 500.</div>
+PAGES.append(page("1 · A dashboard that refuses to answer", """
+<p>Open most market-intelligence tools and every tile has a number. It is only later, when someone asks
+<i>"where did that come from?"</i>, that the trouble starts — a scraped screen, a screenshot of a
+screenshot, a figure nobody can trace.</p>
+<p class="big"><b>MarketEye was built around the opposite instinct.</b> Every figure is a claim, every
+claim has to point at evidence, and every piece of evidence has to come from a source that was cleared
+to collect it. When any link in that chain is missing, the screen says
+<span class="mono">Unavailable</span> — with the reason attached.</p>
+<h3>The one rule: nothing enters without a clearance slip</h3>
+<p>Before any data can appear, a source needs a <b>Source Approval Record (SAR)</b>. The register has 22
+entries and <b>none</b> is cleared for production use: seven passed preliminary technical review and wait
+on legal sign-off; the rest sit at contract, custodian or DPIA stages.</p>
+<pre>  a claim on the dashboard
+      │  "PearlDrop launched in Bahrain …"      badge: Verified · High
+      ▼
+  an evidence record
+      │  EVID-VER-PRD-LAUNCH   Admiralty A1   captured 2026-12-19
+      │  collection method: SYNTHETIC_DEMO_VERIFIED_FIXTURE
+      ▼
+  a registered source  (SRC-013 — a demo press page)
+      ▼
+  a Source Approval Record  →  PENDING_LEGAL_COUNSEL</pre>
+<p>The last line is the interesting one: the showcase ships <b>labelled synthetic fixtures</b> so the
+interface can be demonstrated without touching a live platform; any <i>live</i> collection through that
+source would still be stopped by its SAR. The label is visible in the Evidence Drawer.</p>
 """, 2))
 
-PAGES.append(page("Stop 1 — Executive Overview (/)", f"""
+PAGES.append(page("2 · How to read the badges", f"""
+<p>Every statement carries one of seven <b>epistemic classes</b> — the grammar of the UI:</p>
+{EPI_TABLE}
+<p>Next to many claims is an <b>Admiralty code</b>: the letter rates the source, the number rates the
+information. <span class="mono">A1</span> = authoritative source, independently confirmed.</p>
+{ADM_TABLE}
+<p><b>Evidence also expires.</b> Fee and price observations carry a 7-day decay clock; ownership edges
+last 365 days. Past the deadline a record is marked stale and must be re-verified — a market move from
+last month is not evidence about today.</p>
+""", 3))
+
+PAGES.append(page("Stop 1 · The cover page", f"""
 <img class="shot" src="{img('dashboard.png')}" alt="Executive overview dashboard"/>
 <p class="caption">The synthetic-data banner and NO LIVE PLATFORM SCRAPING badge stay on every screen.</p>
 <ul>
-  <li><b>0 / 22 approved sources.</b> The KPI card reports the SAR state honestly — the default seed
-      authorises nothing, so every connector is blocked.</li>
-  <li><b>Alert usefulness: Unavailable (Votes: 0).</b> When there is not enough evidence to compute a
-      metric, the UI says so rather than showing a placeholder number.</li>
-  <li><b>Epistemic badges</b> — Verified · High, Observed · Medium — each with an evidence ID; click
-      to open the Evidence Drawer with provenance, Admiralty grade and decay deadline.</li>
-  <li><b>Point-in-time reconstruction</b> replays what was known on a chosen date.</li>
-  <li><b>Active KIQs</b> — the Key Intelligence Questions the workspace is organised around, per mode.</li>
-</ul>
-""", 3))
-
-PAGES.append(page("Stop 2 — Market Map (/map)", f"""
-<img class="shot" src="{img('map.png')}" alt="Market map of Bahrain probes"/>
-<ul>
-  <li><b>10 fixed Bahrain probes × 24 canonical outlets</b> on a 2.5 km catchment radius, coloured by
-      supply density (dense vs. thin supply).</li>
-  <li>The page states its own limit: <i>"Restaurant supply density is never equated with proven
-      consumer demand."</i> Thin-coverage candidates are labelled <b>Demand Unproven</b>.</li>
-  <li>Map tiles default to OpenStreetMap and are runtime-configurable.</li>
+  <li>The first thing to read is not the headline count but <b>0 / 22</b>: <i>Approved sources (SAR) —
+      Strict Legal SAR Gate</i>. Nobody has been cleared, and the front page says so.</li>
+  <li>Four developments are ranked at the top, each with a class badge and an evidence ID.</li>
+  <li><b>Alert usefulness</b> reads <span class="mono">Unavailable</span> with <span class="mono">Votes: 0</span> —
+      no decisions recorded, so nothing honest to compute.</li>
+  <li>The <b>point-in-time</b> control replays what was known on a chosen date, from an append-only history.</li>
 </ul>
 """, 4))
 
-PAGES.append(page("Stop 3 — Source &amp; Evidence (/evidence)", f"""
-<img class="shot" src="{img('evidence.png')}" alt="Source and evidence screen"/>
+PAGES.append(page("Stop 2 · Follow a claim into the Evidence Drawer", f"""
+<img class="shot" src="{img('evidence-drawer.png')}" alt="Evidence drawer open over the dashboard"/>
 <ul>
-  <li><b>SAR-001 … SAR-022</b> with explicit gate statuses — PENDING_LEGAL_COUNSEL, PENDING_VENDOR_CONTRACT,
-      PENDING_CUSTODIAN_SETUP, RESTRICTED_SESSION_ONLY, SUSPENDED_OR_KILLED. Zero cleared.</li>
-  <li><b>Run Tier-2 Sync (SAR-gated)</b> refuses cleanly with a readable gate message; the blocked
-      attempt is logged, nothing reaches the network.</li>
-  <li><b>5 Gold Datasets (1,400 records)</b> — captioned "Regression tests on self-generated data —
-      not a market-accuracy metric."</li>
-  <li><b>Custodian (Law 31/2018)</b> — coarse bands only: ≥ 5 CR groups/cell, ≤ 35% share cap, ≥ 30-day
-      lag. Plus a cryptographic audit chain and PDPL 72-hour incident register.</li>
+  <li><b>Evidence ID</b> (<span class="mono">EVID-VER-PRD-LAUNCH</span>) with a <i>Copy ID</i> button.</li>
+  <li><b>Badge + grade</b> — <span class="mono">Verified · A1 · High</span>, matching the Admiralty table.</li>
+  <li><b>Source</b> — <span class="mono">SRC-013</span>, the registered feed the record belongs to.</li>
+  <li><b>Original observation</b> — the raw sentence captured, unedited.</li>
+  <li><b>Collection method</b> — <span class="mono">SYNTHETIC_DEMO_VERIFIED_FIXTURE</span>: a labelled
+      showcase fixture, not a live capture.</li>
+  <li><b>Captured at (UTC)</b> + <b>authoritative reference URL</b> so a reviewer can go and check; a
+      <b>structured payload</b> with the extracted fields.</li>
+  <li>Past its decay date, a record shows a <b>Stale / Re-verify</b> warning.</li>
 </ul>
 """, 5))
 
-PAGES.append(page("Stop 4 — Arabic RTL (العربية toggle)", f"""
-<img class="shot" src="{img('arabic-rtl.png')}" alt="Arabic RTL executive overview"/>
+PAGES.append(page("Stop 3 · Watch the gate say no", f"""
+<img class="shot" src="{img('baskets-demo.png')}" alt="Baskets and Fees — synthetic demo preview"/>
+<p class="caption">Synthetic Demo Preview: badged Observed · SYNTHETIC DEMO · NOT LIVE.</p>
 <ul>
-  <li>One click flips <span class="mono">dir="rtl"</span> for the whole app: sidebar moves right,
-      layouts mirror, every label and the synthetic-data banner switch to Arabic.</li>
-  <li>The backend normalises Gulf Arabic variants before fuzzy matching and classification, so Arabic
-      receipts and titles resolve against the same catalogue as English.</li>
-  <li>The same 13 routes work in both directions; language switching is per-session and reversible
-      from the sidebar toggle.</li>
+  <li>A fixed probe (Seef District), time slot, basket and one isolated customer state feed a relative
+      index and a per-platform fee breakdown — all explicitly fictional.</li>
+  <li>Now press <b>Live SAR Gate View</b> …</li>
 </ul>
 """, 6))
 
-PAGES.append(page("How it works under the hood", """
-<pre>Nuxt 3 (EN/AR RTL · ECharts · Leaflet)
-      │  JWT · RBAC · X-Tenant-Mode
-      ▼
-FastAPI  ──►  Source Approval Record gate ──► blocked?  → 403 / "Unavailable"
-      │                                        │
-      │                                        ▼ cleared
-      ├──►  EvidenceRecord (Admiralty A–F × 1–6, decay, hash-chained audit)
-      ├──►  Main DB (SQLite dev / PostgreSQL 16)
-      └──►  Custodian enclave DB (design only · separate session &amp; RBAC)</pre>
-<ul>
-  <li><b>Every claim has a parent evidence record</b> with a reliability × credibility grade and a decay
-      deadline (7 days for prices/fees, 365 days for ownership).</li>
-  <li><b>Connectors cannot execute without clearance</b> — the SAR gate runs before any fetch, and tests
-      assert zero outbound sockets for unapproved sources; ORM guards reject bare-homepage "Verified" edges.</li>
-  <li><b>173 backend tests</b> plus SHA-pinned CI (SQLite + PostgreSQL 16 migrations, Node 24 frontend
-      build, Gitleaks secret scan, pip-audit and npm audit).</li>
-</ul>
-<h3>Be honest about the edges</h3>
-<div class="card"><h4>No live platform collection</h4><p>Default seed has <b>0</b> production-authorised
-sources; the seven preliminary candidates await counsel sign-off. Nothing is scraped.</p></div>
-<div class="card"><h4>No real merchant data</h4><p>No POS or middleware provider is connected; the
-custodian enclave is <b>design only</b>.</p></div>
-<div class="card"><h4>Not everything is built</h4><p>MFA is <b>not implemented</b>; login throttling is
-<b>per-process in-memory</b>; forecasts and long-horizon baselines are gated <span class="mono">Unavailable</span>.</p></div>
-<div class="card"><h4>No market-accuracy claim</h4><p>Benchmark scores are <b>regression tests on
-self-generated data</b> — they catch software regressions, nothing about the real market.</p></div>
-<div class="card"><h4>Not legal advice</h4><p>Designed around Bahrain PDPL (Law 30/2018) and Competition
-Law (Law 31/2018) principles; every determination is marked <span class="mono">TODO(counsel)</span>.</p></div>
+PAGES.append(page("Stop 3 (continued) · The refusal is the feature", f"""
+<img class="shot" src="{img('baskets-gate.png')}" alt="Baskets and Fees — live SAR gate view showing Unavailable"/>
+<p>The same cell flips to <span class="mono">Unavailable · Pending Legal Counsel</span>:</p>
+<div class="notice"><b>"Live Basket Observations Currently Unavailable for Selected Cell.</b> Tier 4
+Manual Protocol (SRC-021) status: Pending Legal Counsel. No fabricated basket metrics shown." — with
+reason chips: <span class="mono">Reason: no_observations</span> · <span class="mono">SRC-021 (Tier 4):
+Pending Legal Counsel</span> · <span class="mono">SRC-020 (Tier 3 Panel): Pending DPIA &amp; Agency</span>.</div>
+<p>The same pattern repeats on the Evidence screen: <b>Run Tier-2 Sync (SAR-gated)</b> refuses the
+attempt, records it in the audit log, and nothing reaches the network.</p>
 """, 7))
 
-PAGES.append(page("Where to read more", """
-<h3>Repository documents</h3>
+PAGES.append(page("Stop 4 · The map, and what maps usually get wrong", f"""
+<img class="shot" src="{img('map.png')}" alt="Market map of Bahrain probes"/>
 <ul>
-  <li><b>README.md</b> — overview, quickstart, capability status, known limitations</li>
-  <li><b>docs/THROUGH_THE_EYE.md</b> — this tour (markdown source)</li>
-  <li><b>docs/ARCHITECTURE.md</b> — 7-layer architecture &amp; system topology</li>
-  <li><b>docs/LEGAL_AND_GOVERNANCE.md</b> — legal notes, SAR inventory, internal module codes</li>
-  <li><b>docs/EVIDENCE_AUDIT.md</b> — fictional seeded evidence manifest</li>
-  <li><b>docs/MAP_TILES.md</b> — map tile provider setup &amp; OpenStreetMap policy compliance</li>
-  <li><b>SECURITY.md</b> · <b>NOTICE.md</b> · <b>LICENSE</b></li>
+  <li>Ten fixed probes across Bahrain's governorates carry a 2.5 km catchment ring coloured by restaurant
+      supply density.</li>
+  <li>The page carries its own caveat: <i>restaurant supply density is never equated with proven consumer
+      demand.</i> Sparse areas are labelled <b>Thin Supply</b> and their demand is explicitly
+      <b>unproven</b>.</li>
+  <li>Click a row to recentre the map. Map tiles default to OpenStreetMap and can be swapped at runtime.</li>
 </ul>
-<h3>Try it yourself — a five-minute hands-on checklist</h3>
-<ul>
-  <li>Sign in with <code>analyst@marketeye.bh</code> / <code>MarketEye!Analyst2026</code>.</li>
-  <li>Click a development card to open its Evidence Drawer.</li>
-  <li>Toggle <b>العربية (RTL)</b> and back.</li>
-  <li>Open <b>Baskets &amp; Fees</b> and switch between Synthetic Demo Preview and Live SAR Gate View.</li>
-  <li>Open <b>Source &amp; Evidence</b>, press <b>Run Tier-2 Sync (SAR-gated)</b> and read the refusal.</li>
-  <li>Try <b>Market Map</b> — click a probe row to center the map.</li>
-</ul>
-<div class="notice"><b>Fictional data, prototype only.</b> Not a commercial data broker, not a scraping tool,
-not a certified compliance product, not a live custodian enclave, and not a source of real-world
-market data. Copyright (c) 2026 AMM-hub — see LICENSE.</div>
 """, 8))
+
+PAGES.append(page("Stop 5 · The ledger: sources, benchmarks, custody", f"""
+<img class="shot" src="{img('evidence.png')}" alt="Source and evidence screen"/>
+<ul>
+  <li>The <b>SAR ledger</b> — all 22 records with gate states, searchable and filterable by tier.</li>
+  <li><b>Five Gold Datasets (1,400 records)</b> with a caption worth reading twice: <i>Regression tests on
+      self-generated data — not a market-accuracy metric.</i></li>
+  <li><b>Custodian aggregates</b> — coarse ranges only under suppression rules (≥ 5 contributor groups
+      per cell, dominance cap, 30-day lag), designed for a separate custodian database.</li>
+  <li><b>Kill Criteria</b>, a <b>cryptographic audit chain</b> that verifies on load, the PDPL 72-hour
+      incident register, and the <b>Collection Run Audit Log</b> where blocked sync attempts appear.</li>
+</ul>
+""", 9))
+
+PAGES.append(page("Stop 6 · Turn the page around (العربية)", f"""
+<img class="shot" src="{img('arabic-rtl.png')}" alt="Arabic RTL executive overview"/>
+<ul>
+  <li>Click <b>العربية (RTL)</b> and the whole application mirrors: navigation rail moves right, cards
+      flip, labels and notices switch to Arabic.</li>
+  <li>What does <i>not</i> change is the substance — the same evidence IDs, numbers and badges.</li>
+  <li>Arabic is a first-class view, not a translated sticker: the backend normalises Gulf Arabic variants
+      before matching or classifying.</li>
+</ul>
+<h3>A short glossary</h3>
+<table>
+<tr><th>Term</th><th>Meaning in this project</th></tr>
+<tr><td><b>KIQ</b></td><td>Key Intelligence Question — the decision question a screen answers.</td></tr>
+<tr><td><b>SAR</b></td><td>Source Approval Record — the clearance a connector must hold before running.</td></tr>
+<tr><td><b>Evidence record</b></td><td>Provenance object behind a claim: observation, source, grade, timestamps, decay.</td></tr>
+<tr><td><b>Admiralty code</b></td><td>Two-part source/information reliability grade (A–F × 1–6).</td></tr>
+<tr><td><b>Decay / stale</b></td><td>Evidence past its freshness window; must be re-verified before reuse.</td></tr>
+<tr><td><b>Custodian enclave</b></td><td>Separate database designed to release only coarse, suppressed aggregates.</td></tr>
+</table>
+""", 10))
+
+PAGES.append(page("What this demo is not · Take it for a spin", """
+<h3>Be honest about the edges</h3>
+<div class="card"><h4>Not a live feed</h4><p>Default state has <b>0</b> production-authorised sources;
+nothing is scraped.</p></div>
+<div class="card"><h4>Not a custodian</h4><p>The enclave is a design with working guards, not a running
+independent entity.</p></div>
+<div class="card"><h4>Not a finished security product</h4><p>MFA is not implemented and login throttling is
+in-memory per process.</p></div>
+<div class="card"><h4>Not a market forecast</h4><p>Benchmark scores are regression tests on generated
+data — ignore them as accuracy.</p></div>
+<h3>Take it for a spin (five minutes)</h3>
+<ul>
+  <li>Sign in as <code>analyst@marketeye.bh</code> / <code>MarketEye!Analyst2026</code> and open the
+      <b>Executive Overview</b>.</li>
+  <li>Click the first evidence chip (<span class="mono">EVID-VER-PRD-LAUNCH</span>) and read the drawer.</li>
+  <li>Go to <b>Baskets &amp; Fees</b>, view the Synthetic Demo Preview, then press <b>Live SAR Gate View</b>.</li>
+  <li>Open <b>Source &amp; Evidence</b> and press <b>Run Tier-2 Sync (SAR-gated)</b> — expect a clean refusal.</li>
+  <li>Click <b>العربية (RTL)</b>, switch back; open <b>Market Map</b> and click a probe row.</li>
+</ul>
+<p>Running the app yourself takes about a minute — see the Quickstart in
+<span class="mono">README.md</span>. Further reading: <span class="mono">ARCHITECTURE.md</span> ·
+<span class="mono">LEGAL_AND_GOVERNANCE.md</span> · <span class="mono">EVIDENCE_AUDIT.md</span> ·
+<span class="mono">MAP_TILES.md</span>.</p>
+<div class="notice">Fictional data, prototype only. Not a commercial data broker, not a scraping tool, not
+a certified compliance product, not a live custodian enclave, and not a source of real-world market data.
+Copyright (c) 2026 AMM-hub — see LICENSE.</div>
+""", 11))
 
 html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"/>

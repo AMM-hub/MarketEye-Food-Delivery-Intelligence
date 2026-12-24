@@ -1,162 +1,235 @@
 # Through the Eye: a quick tour of MarketEye
 
-*A five-minute visual guide to MARKET EYE — the evidence-gated, bilingual competitive-intelligence
-prototype for Bahrain's food-delivery market. A printable PDF version is at
-[`Through-the-Eye.pdf`](./Through-the-Eye.pdf).*
+*A guided walkthrough of a competitive-intelligence dashboard that is built to say "I don't know" —
+and why that is harder than it sounds.*
 
-> **Fictional data, prototype only.** Every platform, restaurant group, bank, exchange and regulatory
-> timeline shown below (`SwiftBite`, `DuneDash`, `PearlDrop`, `BayExpress`, `CoralRunner`, `OasisEdge`,
-> `GulfCart`) is a **100% fictional synthetic fixture**. Nothing is scraped, nothing real is published.
+A printable PDF version of this tour is at [`Through-the-Eye.pdf`](./Through-the-Eye.pdf).
+
+> **Fictional data — prototype only.** The platforms, restaurant groups, banks, exchanges and regulatory
+> events shown throughout (`SwiftBite`, `DuneDash`, `PearlDrop`, `BayExpress`, `CoralRunner`, `OasisEdge`,
+> `GulfCart`) are synthetic fixtures created for this demo. Nothing here is scraped or real.
 > See [`LEGAL_AND_GOVERNANCE.md`](./LEGAL_AND_GOVERNANCE.md) and [`../NOTICE.md`](../NOTICE.md).
 
 ---
 
-## What is this project?
+## 1. A dashboard that refuses to answer
 
-Ask most market dashboards "where does this number come from?" and you get a scraped screen, a guess,
-or silence. For food-delivery intelligence the figures that matter — all-in checkout cost, merchant net
-payout, fee structure — are the hardest to get without crossing legal or technical boundaries.
+Open most market-intelligence tools and every tile has a number. It is only later, when someone asks
+*"where did that come from?"*, that the trouble starts — a scraped screen, a screenshot of a screenshot,
+a figure nobody can trace.
 
-**MarketEye flips the order of operations: source-approval gates first, provenance second, and an
-explicit `Unavailable` wherever clearance does not exist.**
+MarketEye was built around the opposite instinct. **Every figure is a claim, every claim has to point at
+evidence, and every piece of evidence has to come from a source that was cleared to collect it.** When
+any link in that chain is missing, the screen says `Unavailable` — in plain sight, with the reason
+attached.
 
-It is a working full-stack prototype that demonstrates:
-
-- a **Source Approval Record (SAR) gate** every data connector must pass before it may run;
-- **provenance-linked evidence records** graded on Admiralty reliability × credibility, with decay
-  deadlines and a hash-chained audit trail;
-- a **bilingual EN / AR (RTL)** dashboard with an interactive Bahrain map and evidence drawer;
-- **refusal states instead of invented numbers** when a source is not cleared.
-
-It is **not** a commercial data broker, a scraping tool, a certified compliance product, or a source of
-real market data. Legal analysis is intentionally marked `TODO(counsel)`.
+That single decision changes what the product looks like, how it behaves when you click things, and
+what a "0 / 22" on the home page actually means. This tour walks through the running application to show
+it in practice.
 
 ---
 
-## Run it in 30 seconds
+## 2. The one rule: nothing enters without a clearance slip
 
-Needs Python 3.12, Node 24 LTS and [uv](https://docs.astral.sh/uv/).
+Before any data can appear, a source needs a **Source Approval Record (SAR)** — a written decision that
+says what may be collected, from where, on what legal basis. In this prototype the register has 22
+entries and **none** is cleared for production use. Seven have passed a preliminary technical review and
+wait on legal sign-off; the rest sit at contract, custodian or DPIA stages.
 
-```bash
-# Terminal 1 — backend on http://localhost:8000
-cd backend
-uv venv --python 3.12 .venv && source .venv/bin/activate   # Windows Git Bash: source .venv/Scripts/activate
-uv pip install -e ".[dev]"
-alembic upgrade head && python -m app.seed.bootstrap
-uvicorn app.main:app --port 8000
+Here is the chain behind a single row you can see on screen:
 
-# Terminal 2 — frontend on http://localhost:3000
-cd frontend && npm ci && npm run dev
+```
+  a claim on the dashboard
+      │  "PearlDrop launched in Bahrain …"        badge: Verified · High
+      ▼
+  an evidence record
+      │  EVID-VER-PRD-LAUNCH   Admiralty A1   captured 2026-12-19
+      │  collection method: SYNTHETIC_DEMO_VERIFIED_FIXTURE
+      ▼
+  a registered source  (SRC-013 — a demo press page)
+      ▼
+  a Source Approval Record  →  PENDING_LEGAL_COUNSEL
 ```
 
-Open **http://localhost:3000**, click **RBAC Sign In** in the sidebar and use
-`analyst@marketeye.bh` / `MarketEye!Analyst2026`.
-
-> If you create a local `backend/.env` from `.env.example`, set a non-empty `JWT_SECRET` first — an
-> empty value makes login fail with a 500. The full quickstart (Docker, `.env`, troubleshooting) is in
-> [`../README.md`](../README.md#quickstart).
+The last line is the interesting one. The showcase ships **labelled synthetic fixtures** so the interface
+can be demonstrated without touching a live platform; any *live* collection through that source would
+still be stopped by its SAR. You can see the label in the Evidence Drawer: collection method
+`SYNTHETIC_DEMO_VERIFIED_FIXTURE`.
 
 ---
 
-## The tour
+## 3. How to read the badges
 
-### Stop 1 — Executive Overview (`/`)
+Every statement in the product carries one of seven **epistemic classes**. They are the grammar of the UI:
+
+| Badge | What it means |
+|---|---|
+| **Verified** | Confirmed against a primary record (e.g. an official filing or registry entry). |
+| **Observed** | Seen directly by a cleared collector — "it was on the page at this moment". |
+| **Panel-reported** | Submitted by a consented consumer-panel member. |
+| **Estimated** | Modelled from data, published only with an interval. |
+| **Hypothesis** | An analyst lead, not yet evidence. |
+| **Prediction** | A forward-looking call with a horizon and probability. |
+| **Unavailable** | The system declines to answer and tells you why. |
+
+Next to many claims is an **Admiralty code** — a two-part grade borrowed from intelligence practice.
+The letter rates the source, the number rates the information:
+
+| Letter | Source reliability | | Number | Credibility |
+|---|---|---|---|---|
+| **A** | Authoritative | | **1** | Confirmed by an independent source |
+| **B** | Usually reliable | | **2** | Probably true |
+| **C** | Fairly reliable | | **3** | Possibly true |
+| **D** | Not usually reliable | | **4** | Doubtful |
+| **E** | Unreliable | | **5** | Improbable |
+| **F** | Cannot be judged | | **6** | Cannot be judged |
+
+So `A1` means *authoritative source, independently confirmed*; `C3` means *fairly reliable source,
+possibly true*. The badge you saw above — **Verified · High** — is backed by `A1`.
+
+**Evidence also expires.** Fee and price observations carry a 7-day decay clock; ownership edges last
+365 days. Once the clock runs out the record is marked stale and must be re-verified — a market move from
+last month is not evidence about today.
+
+---
+
+## 4. The tour, in six stops
+
+### Stop 1 — The cover page
 
 ![Executive overview dashboard](./assets/dashboard.png)
 
-*The synthetic-data banner and `NO LIVE PLATFORM SCRAPING` badge stay on every screen.*
+Start at the Executive Overview. The first thing to read is not the headline count but the **0 / 22**
+card: *Approved sources (SAR) — Strict Legal SAR Gate.* In this demo nobody has been cleared, and the
+dashboard says so on the front page instead of burying it.
 
-**What to notice**
+- Four developments are ranked at the top, each with a class badge and an evidence ID.
+- The **Alert usefulness** KPI reads `Unavailable` with `Votes: 0` — no decisions have been recorded,
+  so there is nothing honest to compute.
+- The **point-in-time** control on the right replays what was known on a chosen date, from an
+  append-only history.
 
-- **0 / 22 approved sources.** The KPI card reports the Source Approval Record state honestly — the
-  default seed authorises nothing, so every connector is blocked.
-- **Alert usefulness: `Unavailable` (Votes: 0).** When there is not enough evidence to compute a
-  metric, the UI says so rather than showing a placeholder number.
-- **Epistemic badges** on each development — `Verified · High`, `Observed · Medium` — each with an
-  evidence ID (`EVID-VER-PRD-LAUNCH`). Click to open the Evidence Drawer with provenance, Admiralty
-  grade, captured timestamp and decay deadline.
-- **Point-in-time reconstruction** — pick an as-of date and the append-only history replays what was
-  known then.
-- **Active KIQs** — the Key Intelligence Questions the workspace is organised around, by operating mode
-  (`MODE_A` platform, `MODE_B` restaurant, `MODE_C` market intelligence).
+### Stop 2 — Follow a claim into the Evidence Drawer
 
-### Stop 2 — Market Map (`/map`)
+![Evidence drawer open over the dashboard](./assets/evidence-drawer.png)
+
+Click any development's evidence chip. A drawer slides in from the right with the record behind the claim:
+
+- **Evidence ID** (`EVID-VER-PRD-LAUNCH`) with a *Copy ID* button.
+- **Badge + grade** — `Verified · A1 · High`, aligned with the Admiralty table above.
+- **Source** — `SRC-013`, the registered feed the record belongs to.
+- **Original observation** — the raw sentence that was captured, unedited.
+- **Collection method** — here `SYNTHETIC_DEMO_VERIFIED_FIXTURE`: this record is a labelled showcase
+  fixture, not a live capture.
+- **Captured at (UTC)** and an **authoritative reference URL** — so a reviewer can go and check.
+- **Structured payload** — the machine-readable fields extracted from the observation.
+
+If a record is past its decay date the drawer shows a **Stale / Re-verify** warning. This is the
+"provenance second" half of the rule: you can always get from a sentence on screen back to the sentence
+that produced it.
+
+### Stop 3 — Watch the gate say no (twice)
+
+![Baskets and Fees — synthetic demo preview](./assets/baskets-demo.png)
+
+Open **Baskets & Fees**. With the *Synthetic Demo Preview* toggle selected, the screen is badged
+`Observed · SYNTHETIC DEMO · NOT LIVE` and every figure is explicitly fictional: a fixed probe
+(Seef District), a fixed time slot, a fixed basket and one isolated customer state, feeding a relative
+index and a fee breakdown per fictional platform.
+
+Now press **Live SAR Gate View**:
+
+![Baskets and Fees — live SAR gate view showing Unavailable](./assets/baskets-gate.png)
+
+The card flips to `Unavailable · Pending Legal Counsel`:
+
+> *"Live Basket Observations Currently Unavailable for Selected Cell. Tier 4 Manual Protocol (SRC-021)
+> status: Pending Legal Counsel. No fabricated basket metrics shown."*
+
+with the reasons listed as chips — `Reason: no_observations`, `SRC-021 (Tier 4): Pending Legal Counsel`,
+`SRC-020 (Tier 3 Panel): Pending DPIA & Agency`. **This is the product working**: the same cell that
+showed illustrative numbers a second ago refuses to show a real one, and tells you which clearance it is
+waiting for. The same pattern repeats on the Evidence screen when you press **Run Tier-2 Sync
+(SAR-gated)**: the gate refuses the attempt and records it in the audit log.
+
+### Stop 4 — The map, and the thing maps usually get wrong
 
 ![Market map of Bahrain probes](./assets/map.png)
 
-**What to notice**
+Ten fixed probes across Bahrain's governorates carry a 2.5 km catchment ring coloured by restaurant
+supply density. The page carries its own caveat: *restaurant supply density is never equated with proven
+consumer demand.* Areas with few outlets are labelled **Thin Supply** and their demand is explicitly
+*unproven* — an empty-looking area is an opportunity only if demand evidence exists, and here it does
+not.
 
-- **10 fixed Bahrain probes × 24 canonical outlets** on a 2.5 km catchment radius, coloured by supply
-  density (dense vs. thin supply).
-- The page states its own limit: *"Restaurant supply density is never equated with proven consumer
-  demand."* Thin-coverage candidates are labelled **Demand Unproven**.
-- Map tiles default to OpenStreetMap and are runtime-configurable — see
-  [`MAP_TILES.md`](./MAP_TILES.md).
+Click a row to recentre the map. Map tiles default to OpenStreetMap and can be swapped at runtime.
 
-### Stop 3 — Source & Evidence (`/evidence`)
+### Stop 5 — The ledger: sources, benchmarks, custody
 
-![Source and evidence screen with regression benchmark card](./assets/evidence.png)
+![Source and evidence screen](./assets/evidence.png)
 
-**What to notice**
+The **Source & Evidence** page is the system's paperwork made visible:
 
-- **Source Approval Records (SAR-001 … SAR-022)** with explicit gate statuses —
-  `PENDING_LEGAL_COUNSEL`, `PENDING_VENDOR_CONTRACT`, `PENDING_CUSTODIAN_SETUP`,
-  `RESTRICTED_SESSION_ONLY`, `SUSPENDED_OR_KILLED`. Zero are cleared.
-- **Run Tier-2 Sync (SAR-gated)** — press it and the gate refuses cleanly with a readable message
-  (`Source 'SRC-012' blocked by Source Approval Gate …`). The blocked attempt is still written to the
-  Collection Run Audit Log; nothing reaches the network.
-- **5 Gold Datasets (1,400 records)** — captioned *"Regression tests on self-generated data — not a
-  market-accuracy metric."* These scores catch software regressions; they say nothing about the real
-  market.
-- **Independent Merchant Custodian (Law 31/2018)** — released coarse bands only, guarded by
-  ≥ 5 CR groups per cell, ≤ 35% single-share cap and ≥ 30-day lag.
-- **Cryptographic audit chain** and the **PDPL 72-hour incident register**, both live.
+- The **SAR ledger** — all 22 records with their gate states, searchable and filterable by tier.
+- **Five Gold Datasets (1,400 records)** with a caption worth reading twice: *Regression tests on
+  self-generated data — not a market-accuracy metric.* They exist to catch software regressions.
+- **Custodian aggregates** — coarse ranges only, released under suppression rules (at least five
+  contributor groups per cell, a dominance cap, a 30-day lag), designed for a separate custodian
+  database.
+- **Kill Criteria** and a **cryptographic audit chain** that verifies on load, plus the PDPL 72-hour
+  incident register.
+- The **Collection Run Audit Log**, where blocked sync attempts appear as failed runs.
 
-### Stop 4 — Arabic RTL (`العربية` toggle)
+### Stop 6 — Turn the page around
 
 ![Arabic RTL executive overview](./assets/arabic-rtl.png)
 
-**What to notice**
-
-- One click flips `dir="rtl"` for the whole app: sidebar moves right, layouts mirror, every label and
-  the synthetic-data banner switch to Arabic.
-- The backend normalises Gulf Arabic variants before fuzzy matching and classification, so Arabic
-  receipts/titles resolve against the same catalogue as English.
+Click **العربية (RTL)** in the sidebar. The whole application mirrors: the navigation rail moves to the
+right, cards flip, and every label and notice switches to Arabic. What does *not* change is the
+substance — the same evidence IDs, the same numbers, the same badges. Arabic is a first-class view, not
+a translated sticker, and the backend normalises Gulf Arabic variants before matching or classifying.
 
 ---
 
-## How it works under the hood
+## 5. A short glossary
 
-```
-Nuxt 3 (EN/AR RTL · ECharts · Leaflet)
-        │  JWT · RBAC · X-Tenant-Mode
-        ▼
-FastAPI  ──►  Source Approval Record gate ──► blocked?  → 403 / "Unavailable"
-        │                                        │
-        │                                        ▼ cleared
-        ├──►  EvidenceRecord (Admiralty A–F × 1–6, decay, hash-chained audit)
-        ├──►  Main DB (SQLite dev / PostgreSQL 16)
-        └──►  Custodian enclave DB (design only · separate session & RBAC)
-```
-
-- **Every claim has a parent evidence record** with a reliability × credibility grade and a decay
-  deadline (7 days for prices/fees, 365 days for ownership).
-- **Connectors cannot execute without clearance** — `GatedConnector` calls the SAR gate before any
-  fetch, and regression tests assert zero outbound sockets for unapproved sources.
-- **ORM integrity guards** reject `Verified` ownership edges backed by bare homepages or non-`A`
-  evidence.
-- **173 backend tests** (`cd backend && pytest -q`), plus a SHA-pinned CI pipeline (SQLite and
-  PostgreSQL 16 migrations, frontend build on Node 24, secret scan, dependency audits).
+| Term | Meaning in this project |
+|---|---|
+| **KIQ** | Key Intelligence Question — the decision question a screen is built to answer. |
+| **SAR** | Source Approval Record — the clearance a connector must hold before it may run. |
+| **Evidence record** | The provenance object behind a claim: observation, source, grade, timestamps, decay. |
+| **Admiralty code** | Two-part source/information reliability grade (`A`–`F` × `1`–`6`). |
+| **Epistemic class** | One of the seven labels in §3 describing what kind of statement a figure is. |
+| **Decay / stale** | Evidence past its freshness window; must be re-verified before reuse. |
+| **Custodian enclave** | A separate database designed to release only coarse, suppressed aggregates. |
+| **M14 / M20** | Internal module codes: order-volume estimation (gated) and the consented consumer panel. |
 
 ---
 
-## Be honest about the edges
+## 6. What this demo is not
 
-- No live platform is collected; default seed has **0** production-authorised sources.
-- No real merchant contribution data; the custodian enclave is **design only**.
-- MFA is **not implemented**; login throttling is **per-process in-memory**.
-- Benchmark scores are **regression tests on self-generated data** — not accuracy.
+- Not a live feed. The default state has **0** production-authorised sources; nothing is scraped.
+- Not a custodian. The enclave is a design with working guards, not a running independent entity.
+- Not a finished security product. MFA is not implemented and login throttling is in-memory per process.
+- Not a market forecast. Benchmark scores are regression tests on generated data — ignore them as
+  accuracy.
 
-Full detail: [`../README.md`](../README.md) · [`ARCHITECTURE.md`](./ARCHITECTURE.md) ·
+---
+
+## 7. Take it for a spin (five minutes)
+
+1. Sign in as `analyst@marketeye.bh` / `MarketEye!Analyst2026` and open the **Executive Overview**.
+2. Click the first evidence chip (`EVID-VER-PRD-LAUNCH`) and read the drawer top to bottom.
+3. Go to **Baskets & Fees**, look at the Synthetic Demo Preview, then press **Live SAR Gate View** and
+   read the refusal card.
+4. Open **Source & Evidence** and press **Run Tier-2 Sync (SAR-gated)** — expect a clean refusal.
+5. Click **العربية (RTL)**, then switch back.
+6. Open **Market Map** and click a probe row to move the map.
+
+Running the app yourself takes about a minute: see the Quickstart in [`../README.md`](../README.md).
+
+---
+
+*Further reading: [`ARCHITECTURE.md`](./ARCHITECTURE.md) ·
 [`LEGAL_AND_GOVERNANCE.md`](./LEGAL_AND_GOVERNANCE.md) · [`EVIDENCE_AUDIT.md`](./EVIDENCE_AUDIT.md) ·
-[`MAP_TILES.md`](./MAP_TILES.md).
+[`MAP_TILES.md`](./MAP_TILES.md) · [`../README.md`](../README.md)*
