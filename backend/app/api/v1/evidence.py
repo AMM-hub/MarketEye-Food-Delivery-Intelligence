@@ -105,9 +105,17 @@ def trigger_approved_tier2_feeds(
     claims: dict[str, Any] = Depends(require_admin_or_analyst),
     db: Session = Depends(get_db),
 ) -> dict[str, Any]:
-    """Run all APPROVED_FOR_PROD Tier-2 disclosure & regulatory connectors (SRC-012/013/019)."""
-    runs = sync_all_approved_tier2_feeds(db)
-    db.commit()
+    """Run all APPROVED_FOR_PROD Tier-2 disclosure & regulatory connectors (SRC-012/013/019).
+
+    With the default seed (0 production-authorised sources) the SAR gate blocks every
+    connector; the blocked attempt is recorded and the gate refusal is returned as 403.
+    """
+    try:
+        runs = sync_all_approved_tier2_feeds(db)
+        db.commit()
+    except SourceNotApprovedError as exc:
+        db.commit()
+        raise HTTPException(status_code=403, detail=str(exc)) from exc
     return {"executed_count": len(runs), "runs": runs}
 
 
