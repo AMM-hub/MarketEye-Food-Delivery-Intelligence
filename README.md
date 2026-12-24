@@ -19,6 +19,10 @@
 
 ---
 
+> **New here?** Take the five-minute visual tour: **[Through the Eye: a quick tour of MarketEye](./docs/THROUGH_THE_EYE.md)** —
+> what it is, how it works, and a stop-by-stop walkthrough with screenshots
+> (shareable PDF: [`docs/Through-the-Eye.pdf`](./docs/Through-the-Eye.pdf)).
+
 ## What this is, in plain English
 
 **The problem.** Ask most market dashboards "where does this number come from?" and you get a scraped
@@ -255,6 +259,7 @@ backend/
   scripts/               hermetic backup/restore verifier · gold dataset generator
 frontend/                Nuxt 3 SPA · 13 routes · Arabic RTL · ECharts · Leaflet (OSM default)
 docs/ARCHITECTURE.md     7-layer compliance-by-design & system topology overview
+docs/THROUGH_THE_EYE.md  5-minute visual tour: what the project is, how it works, screenshots
 docs/LEGAL_AND_GOVERNANCE.md  legal notes, SAR inventory & internal module codes
 docs/EVIDENCE_AUDIT.md   fictional showcase evidence manifest (+ evidence_audit.json)
 docs/MAP_TILES.md        map tile provider setup & OSMF usage policy
