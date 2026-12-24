@@ -63,6 +63,9 @@
             {{ goldEval.all_benchmarks_passed ? (lang === "ar" ? "اجتاز جميع المعايير" : "ALL 5 BENCHMARKS PASSED") : "CHECK STATUS" }}
           </span>
         </div>
+        <p class="text-[11px] text-slateink-400">
+          {{ lang === "ar" ? "اختبارات انحدار على بيانات مُولّدة ذاتياً — ليست مقياس دقة سوقية." : "Regression tests on self-generated data — not a market-accuracy metric." }}
+        </p>
         <SkeletonBlock v-if="loading" :rows="4" row-height="14px" />
         <div v-else-if="goldEval" class="font-mono text-[11px] text-slateink-300 space-y-1">
           <p>Entity Pairs ({{ goldEval.datasets.entity_pairs.count }}): Precision {{ goldEval.datasets.entity_pairs.precision }} · Recall {{ goldEval.datasets.entity_pairs.recall }} (FP={{ goldEval.datasets.entity_pairs.auto_merge_fp }})</p>
